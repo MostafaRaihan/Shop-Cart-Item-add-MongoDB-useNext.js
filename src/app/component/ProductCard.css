@@ -1,0 +1,104 @@
+/* =============== Product Card Styles =============== */
+
+.ingredient {
+  background-color: var(--card-bg, #fff);
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+  padding: 1rem;
+}
+
+.ingredient:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+/* =============== Image Section =============== */
+.ingredient__image {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.ingredient__image figure {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+.ingredient__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.ingredient:hover .ingredient__image img {
+  transform: scale(1.05);
+}
+
+/* =============== Title Section =============== */
+.ingredient__title h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-color, #333);
+  margin: 0.5rem 0;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+/* =============== Content Section =============== */
+.ingredient__content .price {
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--accent-color, #0070f3);
+  margin: 0.5rem 0;
+}
+
+/* =============== Button Section (Optional) =============== */
+.ingredient__btn {
+  margin-top: 0.75rem;
+}
+
+.btn-white {
+  background-color: var(--btn-bg, #fff);
+  border: 1px solid #ddd;
+  color: var(--btn-color, #333);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-white:hover {
+  background-color: var(--btn-hover-bg, #0070f3);
+  color: #fff;
+  border-color: var(--btn-hover-bg, #0070f3);
+}
+
+/* =============== Responsive Layout =============== */
+@media (max-width: 768px) {
+  .ingredient {
+    padding: 0.8rem;
+  }
+
+  .ingredient__image {
+    height: 160px;
+  }
+
+  .ingredient__title h3 {
+    font-size: 1rem;
+  }
+
+  .ingredient__content .price {
+    font-size: 0.9rem;
+  }
+}
